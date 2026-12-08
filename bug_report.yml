@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible problem in the AI lab.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Explain the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the page, collaboration mode, and model IDs when relevant. Do not include API keys or private conversations.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: Browser version, operating system, desktop or mobile
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Optional screenshots or sanitized error messages.

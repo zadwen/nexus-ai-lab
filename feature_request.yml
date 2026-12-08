@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement to the AI lab.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would this help you do?
+      description: Describe the task or limitation you want to address.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Proposed improvement
+      description: Explain the behavior you would like to see.
+    validations:
+      required: true
